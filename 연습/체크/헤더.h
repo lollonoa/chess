@@ -160,7 +160,7 @@ static int attacked_by_color_b(char b[8][8], int tr, int tc, int byWhite) {
 }
 
 // ---------- 캐슬링/앙파상/기본 규칙 체크(체크 여부 제외) ----------
-//캐슬링 가능여부(리팩토링)
+//캐슬링 가능여부****
 static int can_castle(int white, int king_r, int king_c, int to_r, int to_c) {
     if (king_r != to_r || abs(to_c - king_c) != 2) return 0;
     int opp = !white;
@@ -213,7 +213,7 @@ static int can_castle(int white, int king_r, int king_c, int to_r, int to_c) {
     }
     return 0;
 }
-//말규칙만 학법인지 판단 (리팩토링
+//말규칙만 학법인지 판단 ****
 static int rule_ok_without_check(int sr, int sc, int er, int ec) {
     char from = board[sr][sc], to = board[er][ec];
     if (from == '.') return 0;
@@ -253,8 +253,7 @@ static int rule_ok_without_check(int sr, int sc, int er, int ec) {
     }
     return 0;
 }
-//실제 보드에 영향없이 이동을 적용해본 상태 만듬
-//리펙토링
+//실제 보드에 영향없이 이동을 적용해본 상태 만듬****
 static void apply_on_copy(char b[8][8], int sr, int sc, int er, int ec) {
     char p = b[sr][sc];
     int dr = er - sr, dc = ec - sc;
@@ -319,7 +318,7 @@ static void update_castling_rights_by_capture_square(int cap_r, int cap_c) {
     if (cap_r == 0 && cap_c == 0) castle_b_q = 0;
     if (cap_r == 0 && cap_c == 7) castle_b_k = 0;
 }
-//실제이동 (리팩토링)
+//실제이동 ****
 static void apply_move(int sr, int sc, int er, int ec, char promo) {
     char from = board[sr][sc];
     int white = is_white(from);
@@ -470,7 +469,7 @@ static int king_in_check_now(int sideWhite) {
     if (kr == -1) return 0;
     return attacked_by_color_b(board, kr, kc, !sideWhite);
 }
-//해당 진영 둘수있는 수 검사(리팩토링)
+//해당 진영 둘수있는 수 검사****
 static int has_any_legal_move_for_side(int sideWhite) {
     int saveTurn = white_to_move;
     white_to_move = sideWhite ? 1 : 0;
@@ -516,8 +515,7 @@ static int check_game_end_and_announce(void) {
 static int is_legal_move(int sr, int sc, int er, int ec, char promo);
 
 static void process_token(const char* tok) {
-    //입력문자열 한 토큰 처리
-    //리팩토링 대상
+    //입력문자열 한 토큰 처리****
     if (!tok || !*tok) return;
 
     // ai on/off

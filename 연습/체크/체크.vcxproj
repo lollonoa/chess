@@ -124,6 +124,7 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="소스.c" />
+    <ClCompile Include="Refactoring.c" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="헤더.h" />

@@ -1,22 +1,26 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\\uC11C\uB3D9\uAC74\\Desktop\\\uC5F0\uC2B5\\",
+  "WorkspaceRootPath": "C:\\Users\\Administrator\\Desktop\\chess\\\uC5F0\uC2B5\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{23FD210E-0DB5-4110-9835-54CE31E61D77}|\uCCB4\uD06C\\\uCCB4\uD06C.vcxproj|C:\\Users\\\uC11C\uB3D9\uAC74\\Desktop\\\uC5F0\uC2B5\\\uCCB4\uD06C\\\uD5E4\uB354.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "AbsoluteMoniker": "D:0:0:{23FD210E-0DB5-4110-9835-54CE31E61D77}|\uCCB4\uD06C\\\uCCB4\uD06C.vcxproj|C:\\Users\\Administrator\\Desktop\\chess\\\uC5F0\uC2B5\\\uCCB4\uD06C\\\uD5E4\uB354.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{23FD210E-0DB5-4110-9835-54CE31E61D77}|\uCCB4\uD06C\\\uCCB4\uD06C.vcxproj|solutionrelative:\uCCB4\uD06C\\\uD5E4\uB354.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{32ECB75D-CD2A-4A00-A7DD-89675B1872DE}|\uC5F0\uC2B5\\\uC5F0\uC2B5.vcxproj|C:\\Users\\\uC11C\uB3D9\uAC74\\Desktop\\\uC5F0\uC2B5\\\uC5F0\uC2B5\\Console.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "AbsoluteMoniker": "D:0:0:{23FD210E-0DB5-4110-9835-54CE31E61D77}|\uCCB4\uD06C\\\uCCB4\uD06C.vcxproj|C:\\Users\\Administrator\\Desktop\\chess\\\uC5F0\uC2B5\\\uCCB4\uD06C\\\uC18C\uC2A4.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{23FD210E-0DB5-4110-9835-54CE31E61D77}|\uCCB4\uD06C\\\uCCB4\uD06C.vcxproj|solutionrelative:\uCCB4\uD06C\\\uC18C\uC2A4.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23FD210E-0DB5-4110-9835-54CE31E61D77}|\uCCB4\uD06C\\\uCCB4\uD06C.vcxproj|C:\\Users\\Administrator\\Desktop\\chess\\\uC5F0\uC2B5\\\uCCB4\uD06C\\Refactoring.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{23FD210E-0DB5-4110-9835-54CE31E61D77}|\uCCB4\uD06C\\\uCCB4\uD06C.vcxproj|solutionrelative:\uCCB4\uD06C\\Refactoring.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32ECB75D-CD2A-4A00-A7DD-89675B1872DE}|\uC5F0\uC2B5\\\uC5F0\uC2B5.vcxproj|C:\\Users\\Administrator\\Desktop\\chess\\\uC5F0\uC2B5\\\uC5F0\uC2B5\\Console.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{32ECB75D-CD2A-4A00-A7DD-89675B1872DE}|\uC5F0\uC2B5\\\uC5F0\uC2B5.vcxproj|solutionrelative:\uC5F0\uC2B5\\Console.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{32ECB75D-CD2A-4A00-A7DD-89675B1872DE}|\uC5F0\uC2B5\\\uC5F0\uC2B5.vcxproj|C:\\Users\\\uC11C\uB3D9\uAC74\\Desktop\\\uC5F0\uC2B5\\\uC5F0\uC2B5\\\uC18C\uC2A4.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "AbsoluteMoniker": "D:0:0:{32ECB75D-CD2A-4A00-A7DD-89675B1872DE}|\uC5F0\uC2B5\\\uC5F0\uC2B5.vcxproj|C:\\Users\\Administrator\\Desktop\\chess\\\uC5F0\uC2B5\\\uC5F0\uC2B5\\\uC18C\uC2A4.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{32ECB75D-CD2A-4A00-A7DD-89675B1872DE}|\uC5F0\uC2B5\\\uC5F0\uC2B5.vcxproj|solutionrelative:\uC5F0\uC2B5\\\uC18C\uC2A4.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{23FD210E-0DB5-4110-9835-54CE31E61D77}|\uCCB4\uD06C\\\uCCB4\uD06C.vcxproj|C:\\Users\\\uC11C\uB3D9\uAC74\\Desktop\\\uC5F0\uC2B5\\\uCCB4\uD06C\\\uC18C\uC2A4.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{23FD210E-0DB5-4110-9835-54CE31E61D77}|\uCCB4\uD06C\\\uCCB4\uD06C.vcxproj|solutionrelative:\uCCB4\uD06C\\\uC18C\uC2A4.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,40 +30,62 @@
       "DocumentGroups": [
         {
           "DockedHeight": 147,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 3,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Refactoring.c",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\chess\\\uC5F0\uC2B5\\\uCCB4\uD06C\\Refactoring.c",
+              "RelativeDocumentMoniker": "\uCCB4\uD06C\\Refactoring.c",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\chess\\\uC5F0\uC2B5\\\uCCB4\uD06C\\Refactoring.c",
+              "RelativeToolTip": "\uCCB4\uD06C\\Refactoring.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-09-03T10:26:39.722Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "\uD5E4\uB354.h",
-              "DocumentMoniker": "C:\\Users\\\uC11C\uB3D9\uAC74\\Desktop\\\uC5F0\uC2B5\\\uCCB4\uD06C\\\uD5E4\uB354.h",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\chess\\\uC5F0\uC2B5\\\uCCB4\uD06C\\\uD5E4\uB354.h",
               "RelativeDocumentMoniker": "\uCCB4\uD06C\\\uD5E4\uB354.h",
-              "ToolTip": "C:\\Users\\\uC11C\uB3D9\uAC74\\Desktop\\\uC5F0\uC2B5\\\uCCB4\uD06C\\\uD5E4\uB354.h",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\chess\\\uC5F0\uC2B5\\\uCCB4\uD06C\\\uD5E4\uB354.h",
               "RelativeToolTip": "\uCCB4\uD06C\\\uD5E4\uB354.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2025-09-01T09:52:45.224Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 1,
               "Title": "\uC18C\uC2A4.c",
-              "DocumentMoniker": "C:\\Users\\\uC11C\uB3D9\uAC74\\Desktop\\\uC5F0\uC2B5\\\uCCB4\uD06C\\\uC18C\uC2A4.c",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\chess\\\uC5F0\uC2B5\\\uCCB4\uD06C\\\uC18C\uC2A4.c",
               "RelativeDocumentMoniker": "\uCCB4\uD06C\\\uC18C\uC2A4.c",
-              "ToolTip": "C:\\Users\\\uC11C\uB3D9\uAC74\\Desktop\\\uC5F0\uC2B5\\\uCCB4\uD06C\\\uC18C\uC2A4.c",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\chess\\\uC5F0\uC2B5\\\uCCB4\uD06C\\\uC18C\uC2A4.c",
               "RelativeToolTip": "\uCCB4\uD06C\\\uC18C\uC2A4.c",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAAaAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABYAAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
-              "WhenOpened": "2025-08-30T11:16:44.257Z"
+              "WhenOpened": "2025-08-30T11:16:44.257Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "Console.h",
-              "DocumentMoniker": "C:\\Users\\\uC11C\uB3D9\uAC74\\Desktop\\\uC5F0\uC2B5\\\uC5F0\uC2B5\\Console.h",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\chess\\\uC5F0\uC2B5\\\uC5F0\uC2B5\\Console.h",
               "RelativeDocumentMoniker": "\uC5F0\uC2B5\\Console.h",
-              "ToolTip": "C:\\Users\\\uC11C\uB3D9\uAC74\\Desktop\\\uC5F0\uC2B5\\\uC5F0\uC2B5\\Console.h",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\chess\\\uC5F0\uC2B5\\\uC5F0\uC2B5\\Console.h",
               "RelativeToolTip": "\uC5F0\uC2B5\\Console.h",
               "ViewState": "AgIAAOoAAAAAAAAAAAAAAFkAAAA6AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
@@ -67,11 +93,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "\uC18C\uC2A4.c",
-              "DocumentMoniker": "C:\\Users\\\uC11C\uB3D9\uAC74\\Desktop\\\uC5F0\uC2B5\\\uC5F0\uC2B5\\\uC18C\uC2A4.c",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\chess\\\uC5F0\uC2B5\\\uC5F0\uC2B5\\\uC18C\uC2A4.c",
               "RelativeDocumentMoniker": "\uC5F0\uC2B5\\\uC18C\uC2A4.c",
-              "ToolTip": "C:\\Users\\\uC11C\uB3D9\uAC74\\Desktop\\\uC5F0\uC2B5\\\uC5F0\uC2B5\\\uC18C\uC2A4.c",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\chess\\\uC5F0\uC2B5\\\uC5F0\uC2B5\\\uC18C\uC2A4.c",
               "RelativeToolTip": "\uC5F0\uC2B5\\\uC18C\uC2A4.c",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
